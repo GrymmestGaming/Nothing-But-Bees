@@ -1,0 +1,56 @@
+Nothing But Bees - Freeware Licence
+====================================
+
+Copyright (c) 2026 Grymmest Gaming. All rights reserved.
+
+
+Free to use
+-----------
+Nothing But Bees is free to download and use. You do not have to pay for
+it.
+
+
+You may
+--------
+- Download and use Nothing But Bees for free, for personal use.
+- Give the complete, unchanged app folder to other people for free.
+  Keep README.txt, CREDITS.md, LICENSE.txt, THIRD_PARTY_NOTICES.md and
+  the licenses folder with it.
+- Tell other people about Nothing But Bees and link to the page where
+  you got it.
+
+
+You may not
+-----------
+- Sell Nothing But Bees, or any part of it, or put it behind a paywall.
+- Use Nothing But Bees, or its art, sounds or code, in a paid product
+  or a commercial service without written permission from the copyright
+  holder.
+- Change, repack or rename the app or its files and share them as
+  Nothing But Bees or as your own work.
+- Claim the app, its code, its art, its sounds, the Nothing But Bees
+  logo, the Grymmest Gaming logo or the MYEH sound as your own.
+
+
+What belongs to whom
+--------------------
+The app, its own code, its art and its own sounds belong to Grymmest
+Gaming, except for the parts listed in CREDITS.md.
+
+Third-party parts keep their own licences. See CREDITS.md,
+THIRD_PARTY_NOTICES.md and the licenses folder. The bee buzz recording
+is used under Creative Commons Attribution 3.0 (CC BY 3.0). It needs
+credit, so keep CREDITS.md and the licenses folder with every copy you
+share.
+
+
+No warranty
+-----------
+Nothing But Bees is provided "as is", without warranty of any kind.
+To the fullest extent allowed by law, the copyright holder is not
+liable for any damage or loss caused by using the app.
+
+
+Contact
+-------
+Contact the maker through the GitHub page where you got this release.

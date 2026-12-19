@@ -1,0 +1,6 @@
+# Local app files and release archives are not part of this repo.
+config.json
+nbb.log
+__pycache__/
+*.pyc
+*.zip
