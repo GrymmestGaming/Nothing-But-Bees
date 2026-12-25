@@ -24,7 +24,9 @@ signed. Choose **More info**, then **Run anyway**.
 
 - Life-size bees that fly, land and walk on your desktop.
 - Deep, soft bee buzz with stereo pan.
-- Click a bee and it flies straight at you.
+- Click a bee and it flies straight at you. Other bees stay calm.
+- Wiggle the mouse fast right on a bee to scare it. In Swarm mode it
+  must move very fast.
 - A small crowd of bees waits in the bottom-left corner.
 - Open the beehive panel from the taskbar or tray icon.
 - Three modes: **Normal**, **Showcase** and **Swarm**.

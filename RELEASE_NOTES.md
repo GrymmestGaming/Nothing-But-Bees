@@ -1,6 +1,6 @@
 # Nothing But Bees v1.0
 
-**Release date:** 19 December 2026  
+**Release date:** 25 December 2026  
 **File:** `Nothing-But-Bees-v1.0-Windows-x64.zip`  
 **Requirements:** Windows 10 or Windows 11, 64-bit
 
@@ -34,6 +34,15 @@ is free to download and use.
 - Photo bee marker shows the active mode, or Pause/Resume when paused.
 - Small surprise: click the Grymmest Gaming logo in the panel. It plays
   once per local day.
+
+## Fixes in this build (25 December 2026)
+
+- A scared bee now always flies away. Before, some walked off slowly.
+- A fast mouse wiggle right on a bee scares it in Normal, Showcase and
+  Swarm modes. A gentle move lets you bring the mouse close.
+- Clicking one bee no longer scares the other bees off the screen or
+  stops new bees from coming.
+- Scared Showcase bees fly off and then come back to their place.
 
 ## How to start
 
